@@ -58,7 +58,7 @@ body {
          }
  #navbar ul {
   display: flex;
-  padding: 0;
+  padding: 10px;
   margin: 0;
   list-style-type: none;
   justify-content: space-evenly;
@@ -117,21 +117,6 @@ main {
                 /* this centers the footer text */
             }
 
-            h1,
-            h2,
-            h3 {
-                color: #ED64F5;
-            }
-
-            h1 {
-                font-size: 25px;
-            }
-
-            strong {
-                /* this styles bold text */
-                color: #ED64F5;
-            }
-
             /* this is just a cool box, it's the darker colored one */
             .box {
                 background-color: #13092D;
@@ -150,23 +135,15 @@ main {
             }
 
 
-            /* BELOW THIS POINT IS MEDIA QUERY */
+/* <-- Media Query --> */
+ @media only screen and (max-width: 800px) {
+   #flex {
+      flex-wrap: wrap;
+         }
 
-            /* so you wanna change the width of your page? 
-    by default, the container width is 900px.
-    in order to keep things responsive, take your new height,
-    and then subtrack it by 100. use this new number as the 
-    "max-width" value below
-    */
-
-            @media only screen and (max-width: 800px) {
-                #flex {
-                    flex-wrap: wrap;
-                }
-
-                aside {
-                    width: 100%;
-                }
+   aside {
+      width: 100%;
+         }
 
                 /* the order of the items is adjusted here for responsiveness!
       since the sidebars would be too small on a mobile device.
