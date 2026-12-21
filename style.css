@@ -56,9 +56,10 @@ body {
    background-color: #13092D;
    width: 100%;
          }
+
  #navbar ul {
   display: flex;
-  padding: 10px;
+  padding: 0;
   margin: 0;
   list-style-type: none;
   justify-content: space-evenly;
@@ -92,7 +93,11 @@ main {
      flex: 1;
      padding: 10px;
      order: 2;
-            }
+     }
+
+footer {
+   padding: 10px;
+       }
 
             /* what's this "order" stuff about??
     allow me to explain!
