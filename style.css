@@ -96,7 +96,7 @@ main {
      width: 575px;
      }
 
-#footer {
+footer {
    margin: 10px 0px;
    width: 100%;
        }
@@ -162,11 +162,8 @@ main {
                 #leftSidebar {
                     order: 2;
                 }
-                #rightSidebar {
-                    order: 3;
-                }
                 #footer {
-                    order: 4;
+                    order: 3;
                 }
                 #navbar ul {
                     flex-wrap: wrap;
