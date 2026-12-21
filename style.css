@@ -2,15 +2,21 @@
 /* This is heavily inspired by sadgrl's layout, OUR savior. I was kind of lazy remaking all my css from scratch to be honest.*/
 /* Consider that I started off from her base and added my other shitty css file. */
 
-/* <-- Fonts --> */
+/* <-- Fonts & text --> */
 @font-face { font-family: 'Chubster'; src: url("Assets/Fonts/Chubster.ttf") format("truetype"); }
 @font-face { font-family: 'FrogPrincess'; src: url("Assets/Fonts/FrogPrincess.ttf") format("truetype"); }
-@font-face { font-family: 'dysinfo'; src: url("Assets/Fonts/dysin4mation.ttf") format("truetype"); }
+@font-face { font-family: 'Dysinfo'; src: url("Assets/Fonts/dysin4mation.ttf") format("truetype"); }
 @font-face { font-family: 'Deltarune'; src: url("Assets/Fonts/deltarune.ttf") format("truetype"); }
 @font-face { font-family: 'Pixel'; src: url("Assets/Fonts/PixelOperator.ttf") format("truetype"); }
 @font-face { font-family: 'PixelBold'; src: url("Assets/Fonts/PixelOperator-Bold.ttf") format("truetype"); }
 @font-face { font-family: 'Slanted'; src: url("Assets/Fonts/Slanted.ttf") format("truetype"); }
 @font-face { font-family: 'Witchqueen'; src: url("Assets/Fonts/Witchqueen.ttf") format("truetype"); }
+
+a {font-family: 'Pixel';}
+b {font-family: 'PixelBold;'}
+p {font-family: 'Pixel';}
+li {font-family: 'PixelBold';}
+h1 {font-family: 'Deltarune';}
 
 body {
    margin: 0;
@@ -58,18 +64,13 @@ body {
   justify-content: space-evenly;
             }
 
-            #navbar li {
-                padding-top: 10px;
-            }
+   #navbar li {
+     padding-top: 10px;
+              }
 
-            /* navigation links*/
-            #navbar li a {
-                color: #ED64F5;
-                /* navbar text color */
-                font-weight: 800;
-                text-decoration: none;
-                /* this removes the underline */
-            }
+   #navbar li a {
+     color: blue;
+                }
 
             /* navigation link when a link is hovered over */
             #navbar li a:hover {
