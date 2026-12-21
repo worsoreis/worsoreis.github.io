@@ -1,145 +1,264 @@
-/* This CSS is inspired by NEONbandit's!! That person is extremely talented and I love the way everything is layered! ALL CREDITS GO TO THEM!!!!! */
+   <!-- THIS IS THE CSS !-->
+        <style>
+            /* user styles */
 
-/* == IMPORTS == */
-@font-face { font-family: 'Deltarune'; src: url("Assets/Fonts/Deltarune.ttf") format("truetype"); }
-@font-face { font-family: 'Pixel'; src: url("Assets/Fonts/PixelOperator.ttf") format("truetype"); }
-@font-face { font-family: 'PixelBold'; src: url("Assets/Fonts/PixelOperator-Bold.ttf") format("truetype"); }
+            /* styles are what change the color and sizes of stuff on your site. */
 
-/* == ROOT == */
-:root {
-    /* -- Colors -- */
-  --bgcolor: #f2e8e1; 
-  
-    /* -- Texts -- */
-  
-    /* -- Boxes -- */
-  --shadow-color1: #FF0000; 
-  --shadow-color2: #00FFFF;
-  --box-color: black;
-  
-    /* -- Borders -- */
-  --border: 2px solid white;
-  --blueborder: 2px solid blue;
-  --redborder: 2px solid red;
-  --greenborder: 2px solid green;
+            /* these are variables that are being used in the code
+    these tended to confuse some people, so I only kept 
+    the images as variables */
+
+            :root {
+                --header-image: url('https://sadhost.neocities.org/images/layouts/wp.jpeg');
+                --body-bg-image: url('https://sadhost.neocities.org/images/tiles/purplesky.gif');
+
+                /* colors */
+                --content: #43256E;
+            }
+
+            /* if you have the URL of a font, you can set it below */
+            /* feel free to delete this if it's not your vibe */
+
+            /* this seems like a lot for just one font and I would have to agree 
+    but I wanted to include an example of how to include a custom font.
+    If you download a font file you can upload it onto your Neocities
+    and then link it! Many fonts have separate files for each style
+    (bold, italic, etc. T_T) which is why there are so many!
     
-    /* -- Misc -- */
-  --pixel-font: "Pixel", monospace;
-  --pixelbold-font: "PixelBold", monospace;
-  --delta-font: "Deltarune", monospace;
-}
+    */
 
-a { font-family: var(--pixel-font); background-clip: text; text-decoration: none; font-size: 25px; transition: 0s ease-in; cursor: pointer;}
-a:hover {background-clip: text; text-decoration: underline; }
-a:visited { color: blue;}
-b {}
-p { font-family: var(--pixel-font); color: white; font-size: 12px; }
-h1 { font-family: var(--delta-font); color: var(--darkblue); font-size: 50px; text-shadow: var(--title-shadow); letter-spacing: 1px; }
-h2 { font-family: var(--delta-font); color: var(--red); font-size: 45px; text-shadow: var(--title-shadowred); align-items: center; justify-content: center; display: flex; }
-h3 { font-family: var(--pixelbold-font); color: var(--red); font-size: 25px; text-shadow: var(--title-shadowred);display: flex; margin: auto; }
-h4 { font-family: var(--pixelbold-font); color: cyan; font-size: 20px; }
-li { font-family: var(--pixelbold-font); font-size: 14px;}
-ul { list-style: "* ";}
+            @font-face {
+                font-family: Nunito;
+                src: url('https://sadhost.neocities.org/fonts/Nunito-Regular.ttf');
+            }
 
-#container { width: 1100px; margin: 0 auto; image-rendering: pixelated;}
+            @font-face {
+                font-family: Nunito;
+                src: url('https://sadhost.neocities.org/fonts/Nunito-Bold.ttf');
+                font-weight: bold;
+            }
 
-#flex { display: flex; justify-content: center; }
+            @font-face {
+                font-family: Nunito;
+                src: url('https://sadhost.neocities.org/fonts/Nunito-Italic.ttf');
+                font-style: italic;
+            }
 
-/* == MAIN STUFF!!! == */
-body { background: black; background-image: url(https://raw.githubusercontent.com/worsoreis/worsoreis.github.io/refs/heads/main/Assets/Images/hyena.png); background-repeat: repeat; margin: 0; }
-  
-.header { margin: 10px 0;  font-family: var(--deltarune-font); color: white; font-size: 40px;  text-shadow: var(--title-shadow);  display: flex;  align-items: center; justify-content: center; }
+            @font-face {
+                font-family: Nunito;
+                src: url('https://sadhost.neocities.org/fonts/Nunito-BoldItalic.ttf');
+                font-style: italic;
+                font-weight: bold;
+            }
 
-#navbar { border: var(--border); display: flex; width: 100%}
-#navbar a { font-size: 25px; text-decoration: none; padding: 10px; padding-left: 40px; align-items: center; }
-#navbar a:hover { color: red; }
+            body {
+                font-family: 'Nunito', sans-serif;
+                margin: 0;
+                background-color: #08031A;
+                /* you can delete the line below if you'd prefer to not use an image */
+                background-size: 65px;
+                color: #fceaff;
+                background-image: var(--body-bg-image);
+            }
 
-.box { background-color: black; border: var(--smallborder); padding: 10px; margin: 10px; }
+            * {
+                box-sizing: border-box;
+            }
 
-aside { border: var(--smallborder); width: 200px; padding: 10px; margin: 10px auto; word-wrap: break-word; }
-main { border: var(--smallborder); width: 700px; padding: 10px; margin: 10px auto; word-wrap: break-word; order: 2; align-items: center; font-size: smaller; }
-footer p { font-size: 14px; color: black; text-align: center; letter-spacing: 1.5px; line-height: 5px; }
-#left { order: 1; margin-right: 10px; }
-#right{ order: 3; margin-left: 10px; }
+            /* below this line is CSS for the layout */
 
-.button { line-height: 1; max-width: 250px; width: fit-content; border: 5px solid white; background: var(--box-color); padding: 6px 12px; margin: 10px auto; border-radius: 5px; font-size: 15px; transition: 0.2s ease; }
-.button h2 { margin: 0; color: white; text-shadow: var(--button-text-shadow); }
-
-.imageholder { max-width: 700px; max-height: 650px; overflow: hidden; }
-.smallimage { max-width: 200px; max-height: 200px; overflow: hidden; }
-
-/* == SPECIFIC PAGES CSS == */
-/* -- Home -- */
-.warningbox { width: 650px; position: relative; margin: 20px auto ; display: flex; padding: 10px; border: var(--lightred-border); color: yellow; font-family: var(--secondary-font); max-height: 200px; overflow: auto; }
-.warningbox ul { margin: 10px; padding-left: 20px; }
-.warningbox li { line-height: 1.5; color: var(--red); font-weight: 450;}
-
-#statuscafe { padding: .5em; background: var(--bgcolor); border: var(--lightblue-border); }
-#statuscafe-username { margin-bottom: .5em; font-family: var(--indie2-font); font-size: 10px; color: var(--blue); }
-#statuscafe-content { font-family: var(--indie2-font); margin: 0 1em 0.5em 1em; font-size: 14px; color: var(--darkred); }
-
-/* -- Links --*/
-.linklist { max-width: 900px; max-height: 200px; padding: 5px; margin: auto; border: var(--smallborder); }
-.coolheader { max-width: fit-content; max-height: fit-content; margin: auto; margin-bottom: 25px;}
-
-/* -- Art --*/
-.scroll-container { background-color: #3D3A38; border: 2px solid #797471; overflow: auto; white-space: nowrap; padding: 5px; }
-.scroll-container img { padding: 5px; max-height: 250px; max-width: 100%; width: auto; height: auto; }
-
-.galleryimage { border-radius: 5px; cursor: pointer; transition: 0.3s; width: auto; max-height: 250px; }
-.galleryimage:hover { opacity: 0.7; }
-
-.modal { display: none; position: fixed; z-index: 1; padding-top: 50px; height: 100%; left: 0; top: 0; width: 100%; overflow: auto; background-color: rgba(0,0,0,0.9);}
-.modal-content { margin: auto; display: block; width: 80%; max-width: 500px; }
-
-#caption { font-family: var(--indie-font); margin: auto; display: block; width: 80%; max-width: 700px; text-align: center; color: #ccc; padding: 10px 0; }
-
-.prev, .next { position: absolute; top: 50%; cursor: pointer; padding: 10px; user-select: none; color: #F2E8E1; }
-.prev { left: 10px; }
-.next { right: 10px; }
-
-.close { position: absolute; top: 15px; right: 35px; color: #F2E8E1; font-size: 40px; font-weight: bold; transition: 0.3s; }
-.close:hover,
-.close:focus { color: #bbb; text-decoration: none; cursor: pointer; }
+            /* this is a CSS comment
+    to uncomment a line of CSS, remove the * and the /
+    before and after the text */
 
 
-/* ===== AUTOPLAY ===== */
-.buttondiv { cursor: pointer; position: fixed; height: 35px; bottom: 5px; width: 35px; left: 5px;}
+            /* the "container" is what wraps your entire website */
+            /* if you want something (like the header) to be Wider than
+    the other elements, you will need to move that div outside
+    of the container */
+            #container {
+                max-width: 900px;
+                /* this is the width of your layout! */
+                /* if you change the above value, scroll to the bottom
+      and change the media query according to the comment! */
+                margin: 0 auto;
+                /* this centers the entire page */
+            }
 
-.autoplayer button { background: var(--lightgreen); cursor: pointer; color: #3bab2d; border: var(--greenborder); border-radius: 25px; padding: 1px 4px 0px 4px; font-size: 18px; position: fixed; height: 35px; bottom: 5px; width: 35px; left: 5px;}
+            /* the area below is for all links on your page
+    EXCEPT for the navigation */
+            #container a {
+                color: #ED64F5;
+                font-weight: bold;
+                /* if you want to remove the underline
+      you can add a line below here that says:
+      text-decoration:none; */
+            }
 
-.autoplayer a { background: var(--lightgreen); color: #2b9c1f; text-decoration: none; padding: 10px; padding-top: 10px; position: fixed; font-family: var(--indie-font); font-size: 18px; bottom: 5px; z-index: 1; left: 50px; border: var(--greenborder); border-radius: 20px;}
+            #header {
+                width: 100%;
+                background-color: #5e4e8c;
+                /* header color here! */
+                height: 150px;
+                /* this is only for a background image! */
+                /* if you want to put images IN the header, 
+      you can add them directly to the <div id="header"></div> element! */
+                background-image: var(--header-image);
+                background-size: 100%;
+            }
+
+            /* navigation section!! */
+            #navbar {
+                height: 40px;
+                background-color: #13092D;
+                /* navbar color */
+                width: 100%;
+            }
+
+            #navbar ul {
+                display: flex;
+                padding: 0;
+                margin: 0;
+                list-style-type: none;
+                justify-content: space-evenly;
+            }
+
+            #navbar li {
+                padding-top: 10px;
+            }
+
+            /* navigation links*/
+            #navbar li a {
+                color: #ED64F5;
+                /* navbar text color */
+                font-weight: 800;
+                text-decoration: none;
+                /* this removes the underline */
+            }
+
+            /* navigation link when a link is hovered over */
+            #navbar li a:hover {
+                color: #a49cba;
+                text-decoration: underline;
+            }
+
+            #flex {
+                display: flex;
+            }
+
+            /* this colors BOTH sidebars
+    if you want to style them separately,
+    create styles for #leftSidebar and #rightSidebar */
+            aside {
+                background-color: #241445;
+                width: 200px;
+                padding: 20px;
+                font-size: smaller;
+                /* this makes the sidebar text slightly smaller */
+            }
 
 
-/* ===== ANIMATIONS ===== */
-/* -- Moving background -- */
-.movebg { animation: movebg 16s linear infinite; }
-@keyframes movebg { from { background-position: -180px;} to { background-position: 180px -180px;}}
+            /* this is the color of the main content area,
+    between the sidebars! */
+            main {
+                background-color: #43256E;
+                flex: 1;
+                padding: 20px;
+                order: 2;
+            }
 
-/* -- Rainbow -- */
-.rainbow { animation: rainbow 16s linear infinite; background: linear-gradient(90deg, red, #ffa500, yellow, #00FF00, cyan, blue, #9F00FF, #FF00FF,red ); background-size: 400% auto; background-clip: text; color: transparent; }
-@keyframes rainbow { from { background-position: 0 50%;} to { background-position: 400% 50%;}}
+            /* what's this "order" stuff about??
+    allow me to explain!
+    if you're using both sidebars, the "order" value
+    tells the CSS the order in which to display them.
+    left sidebar is 1, content is 2, and right sidebar is 3! */
+
+            */ #leftSidebar {
+                order: 1;
+            }
+
+            #rightSidebar {
+                order: 3;
+            }
+
+            footer {
+                background-color: #13092D;
+                /* background color for footer */
+                width: 100%;
+                height: 40px;
+                padding: 10px;
+                text-align: center;
+                /* this centers the footer text */
+            }
+
+            h1,
+            h2,
+            h3 {
+                color: #ED64F5;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            strong {
+                /* this styles bold text */
+                color: #ED64F5;
+            }
+
+            /* this is just a cool box, it's the darker colored one */
+            .box {
+                background-color: #13092D;
+                border: 1px solid #ED64F5;
+                padding: 10px;
+            }
+
+            /* CSS for extras */
+
+            #topBar {
+                width: 100%;
+                height: 30px;
+                padding: 10px;
+                font-size: smaller;
+                background-color: #13092D;
+            }
 
 
-/* -----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+            /* BELOW THIS POINT IS MEDIA QUERY */
 
+            /* so you wanna change the width of your page? 
+    by default, the container width is 900px.
+    in order to keep things responsive, take your new height,
+    and then subtrack it by 100. use this new number as the 
+    "max-width" value below
+    */
 
-/* == FOR OTHERSSS LIKE ME == */
-@media only screen and (min-width: 700px) {
-li { font-size: 18px; }
-h2 { font-size: 40px; }
-h3 { font-size: 30px; }
+            @media only screen and (max-width: 800px) {
+                #flex {
+                    flex-wrap: wrap;
+                }
 
-#container { width: 900px; margin: 0 auto; }
-main { width: 500px; }
-footer p { font-size: 12px; margin-bottom: 15px;}
+                aside {
+                    width: 100%;
+                }
 
-.linklist li { font-size: 14px; }
-.linklist a { font-size: 20px; }
+                /* the order of the items is adjusted here for responsiveness!
+      since the sidebars would be too small on a mobile device.
+      feel free to play around with the order!
+      */
+                main {
+                    order: 1;
+                }
+                #leftSidebar {
+                    order: 2;
+                }
+                #rightSidebar {
+                    order: 3;
+                }
+                #navbar ul {
+                    flex-wrap: wrap;
+                }
+            }
+        </style>
 
-.warningbox { width: 450px; }
-.warningbox li { font-size : 14px; }
-
-.autoplayer a { padding: 5px; font-size: 12px;}
-
-}
+    
