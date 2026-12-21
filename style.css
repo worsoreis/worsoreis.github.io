@@ -82,7 +82,7 @@ body {
 
  aside {
    background-color: #241445;
-   width: 225px;
+   width: 175px;
    padding: 10px;
    font-size: 12px;
        }
@@ -93,7 +93,7 @@ main {
      flex: 1;
      padding: 10px;
      order: 2;
-     width: 525px;
+     width: 575px;
      }
 
 #footer {
