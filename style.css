@@ -165,6 +165,9 @@ main {
                 #rightSidebar {
                     order: 3;
                 }
+                #footer {
+                    order: 4;
+                }
                 #navbar ul {
                     flex-wrap: wrap;
                 }
