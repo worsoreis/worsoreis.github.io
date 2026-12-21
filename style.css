@@ -42,7 +42,7 @@ body {
    height: 150px;
    background-image: var(--header-image);
    background-size: 100%;
-   margin-top: 10px;
+   margin: 10px 0;
         }
 
  #navbar {
