@@ -43,7 +43,7 @@ body {
              }
 
 #header {
-   width: 750px;
+   width: 100%;
    background-color: #5e4e8c;
    height: 150px;
    background-image: var(--header-image);
@@ -54,7 +54,7 @@ body {
  #navbar {
    height: 40px;
    background-color: #13092D;
-   width: 750px;
+   width: 100%;
          }
 
  #navbar ul {
@@ -98,7 +98,7 @@ main {
 
 #footer {
    margin: 10px 0px;
-   width: 750px;
+   width: 100%;
        }
 
             /* what's this "order" stuff about??
