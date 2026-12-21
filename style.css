@@ -33,7 +33,7 @@ body {
 /* <-- Layout --> */
 
 #container {
-   max-width: 750px;
+   width: 750px;
    margin: 0 auto;
             }
 
@@ -97,7 +97,6 @@ main {
 
 #footer {
    margin: 10px 0px;
-   padding: 10px;
    width: 750px;
        }
 
