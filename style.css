@@ -33,7 +33,7 @@ body {
 /* <-- Layout --> */
 
 #container {
-   width: 750px;
+   max-width: 750px;
    margin: 0 auto;
             }
 
@@ -43,7 +43,7 @@ body {
              }
 
 #header {
-   width: 100%;
+   width: 750px;
    background-color: #5e4e8c;
    height: 150px;
    background-image: var(--header-image);
@@ -54,7 +54,7 @@ body {
  #navbar {
    height: 40px;
    background-color: #13092D;
-   width: 100%;
+   width: 750px;
          }
 
  #navbar ul {
@@ -82,7 +82,7 @@ body {
 
  aside {
    background-color: #241445;
-   width: 200px;
+   width: 225px;
    padding: 10px;
    font-size: 12px;
        }
@@ -93,6 +93,7 @@ main {
      flex: 1;
      padding: 10px;
      order: 2;
+     width: 525px;
      }
 
 #footer {
