@@ -82,18 +82,16 @@ body {
  aside {
    background-color: #241445;
    width: 200px;
-   padding: 20px;
+   padding: 10px;
    font-size: 12px;
        }
 
 
-            /* this is the color of the main content area,
-    between the sidebars! */
-            main {
-                background-color: #43256E;
-                flex: 1;
-                padding: 20px;
-                order: 2;
+main {
+     background-color: #43256E;
+     flex: 1;
+     padding: 10px;
+     order: 2;
             }
 
             /* what's this "order" stuff about??
