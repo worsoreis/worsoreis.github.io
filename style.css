@@ -1,5 +1,5 @@
 /* Oh hey! I think you're lost. Unless you want to check my CSS, you may leave. :) */
-/* This is heavily inspired by sadgrl's layout, our savior. I was kind of lazy remaking all my css from scratch to be honest.*/
+/* This is heavily inspired by sadgrl's layout, OUR savior. I was kind of lazy remaking all my css from scratch to be honest.*/
 /* Consider that I started off from her base and added my other shitty css file. */
 
 /* <-- Fonts --> */
@@ -42,23 +42,20 @@ body {
    height: 150px;
    background-image: var(--header-image);
    background-size: 100%;
-   margin: 10px;
+   margin-top: 10px;
         }
 
-            /* navigation section!! */
-            #navbar {
-                height: 40px;
-                background-color: #13092D;
-                /* navbar color */
-                width: 100%;
-            }
-
-            #navbar ul {
-                display: flex;
-                padding: 0;
-                margin: 0;
-                list-style-type: none;
-                justify-content: space-evenly;
+ #navbar {
+   height: 40px;
+   background-color: #13092D;
+   width: 100%;
+         }
+ #navbar ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  justify-content: space-evenly;
             }
 
             #navbar li {
