@@ -69,29 +69,22 @@ body {
               }
 
    #navbar li a {
-     color: blue;
+     color: white;
                 }
 
-            /* navigation link when a link is hovered over */
-            #navbar li a:hover {
-                color: #a49cba;
-                text-decoration: underline;
-            }
+   #navbar li a:hover {
+     color: blue;
+     text-decoration: underline;
+                      }
 
-            #flex {
-                display: flex;
-            }
+ #flex {display: flex;}
 
-            /* this colors BOTH sidebars
-    if you want to style them separately,
-    create styles for #leftSidebar and #rightSidebar */
-            aside {
-                background-color: #241445;
-                width: 200px;
-                padding: 20px;
-                font-size: smaller;
-                /* this makes the sidebar text slightly smaller */
-            }
+ aside {
+   background-color: #241445;
+   width: 200px;
+   padding: 20px;
+   font-size: 12px;
+       }
 
 
             /* this is the color of the main content area,
