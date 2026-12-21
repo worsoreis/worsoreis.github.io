@@ -1,13 +1,6 @@
 /* This CSS is inspired by NEONbandit's!! That person is extremely talented and I love the way everything is layered! ALL CREDITS GO TO THEM!!!!! */
 
 /* == IMPORTS == */
-@import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css);
-@import url("https://fonts.googleapis.com/css?family=Indie Flower");
-@import url("https://fonts.googleapis.com/css?family=The Girl Next Door");
-@import url("https://fonts.googleapis.com/css?family=Over the Rainbow");
-@import url("https://fonts.googleapis.com/css?family=Swanky and Moo Moo");
-@import url("https://fonts.googleapis.com/css?family=Yomogi");
-@import url("https://fonts.googleapis.com/css?family=Lavishly Yours");
 @font-face { font-family: 'Deltarune'; src: url("Assets/Fonts/Deltarune.ttf") format("truetype"); }
 @font-face { font-family: 'Pixel'; src: url("Assets/Fonts/PixelOperator.ttf") format("truetype"); }
 @font-face { font-family: 'PixelBold'; src: url("Assets/Fonts/PixelOperator-Bold.ttf") format("truetype"); }
@@ -16,32 +9,8 @@
 :root {
     /* -- Colors -- */
   --bgcolor: #f2e8e1; 
-  --scrollbar-bg: #000000;
-  --darkred: #990606;
-  --darkblue: #090699;
-  --darkgreen: #0d9906;
-  --darkpurple: #5d0699;
-  --darkbeige: #d4cac4;
-  --red: #cf1010;
-  --blue: #1018cf;
-  --green: #14cf10;
-  --purple: #9210cf;
-  --orange: #d16710;
-  --lightred: #ebbcbc;
-  --lightblue: #bcc4eb;
-  --lightgreen: #c1ebbc;
-  --lightpurple: #d5bceb;
   
     /* -- Texts -- */
-  --link-color: #ff0000;
-  --link-hover: #0000FF;
-  --title-shadow: 4px 4px var(--lightblue);
-  --title-shadow2: 2px 2px var(--lightblue);
-  --title-shadowred: 2px 2px var(--lightred);
-  --title-shadowgreen: 2px 2px var(--lightgreen);
-  --button-text-shadow: 0 0 5px #FFF;
-  --text-shadow-dia: 3px 3px var(--shadow-color);
-  --shadow-color: #282864;
   
     /* -- Boxes -- */
   --shadow-color1: #FF0000; 
@@ -49,37 +18,27 @@
   --box-color: black;
   
     /* -- Borders -- */
-  --border: 2px solid var(--darkblue);
-  --lightblue-border: 2px solid var(--lightblue);
-  --lightred-border: 2px solid #ef9494;
-  --blueborder: 2px solid var(--blue);
-  --redborder: 2px solid var(--red);
-  --greenborder: 2px solid #43c433;
-  --darkgreen-border: 2px solid #3cab2e;
-  --smallborder : 2px solid var(--darkbeige);
-  
+  --border: 2px solid white;
+  --blueborder: 2px solid blue;
+  --redborder: 2px solid red;
+  --greenborder: 2px solid green;
+    
     /* -- Misc -- */
   --pixel-font: "Pixel", monospace;
   --pixelbold-font: "PixelBold", monospace;
-  --deltarune-font: "Deltarune", monospace;
-  --girl-font: "The Girl Next Door", monospace;
-  --indie2-font:"Swanky and Moo Moo",monospace;
-  --indie-font: "Indie Flower", monospace;
-  --caveat-font: "Over the Rainbow", monospace;
-  --japanese-font: "Yomogi", monospace;
-  --fancy-font: "Lavishly Yours", monospace;
+  --delta-font: "Deltarune", monospace;
 }
 
-a { font-family: var(--indie2-font); background-clip: text; text-decoration: none; font-size: 25px; transition: 0s ease-in; cursor: pointer;}
+a { font-family: var(--pixel-font); background-clip: text; text-decoration: none; font-size: 25px; transition: 0s ease-in; cursor: pointer;}
 a:hover {background-clip: text; text-decoration: underline; }
-a:visited { color: var(--blue);}
-b { color: #208787; }
-p { font-family: var(--indie-font); color: var(--darkblue); font-size: 14px; }
-h1 { font-family: var(--caveat-font); color: var(--darkblue); font-size: 50px; text-shadow: var(--title-shadow); letter-spacing: 1px; }
-h2 { font-family: var(--indie-font); color: var(--red); font-size: 45px; text-shadow: var(--title-shadowred); align-items: center; justify-content: center; display: flex; }
-h3 { font-family: var(--indie-font); color: var(--red); font-size: 25px; text-shadow: var(--title-shadowred);display: flex; margin: auto; }
-h4 { font-family: var(--pixel-font); color: cyan; font-size: 20px; }
-li { font-family: var(--indie-font); font-size: 14px;}
+a:visited { color: blue;}
+b {}
+p { font-family: var(--pixel-font); color: white; font-size: 12px; }
+h1 { font-family: var(--delta-font); color: var(--darkblue); font-size: 50px; text-shadow: var(--title-shadow); letter-spacing: 1px; }
+h2 { font-family: var(--delta-font); color: var(--red); font-size: 45px; text-shadow: var(--title-shadowred); align-items: center; justify-content: center; display: flex; }
+h3 { font-family: var(--pixelbold-font); color: var(--red); font-size: 25px; text-shadow: var(--title-shadowred);display: flex; margin: auto; }
+h4 { font-family: var(--pixelbold-font); color: cyan; font-size: 20px; }
+li { font-family: var(--pixelbold-font); font-size: 14px;}
 ul { list-style: "* ";}
 
 #container { width: 1100px; margin: 0 auto; image-rendering: pixelated;}
@@ -87,13 +46,13 @@ ul { list-style: "* ";}
 #flex { display: flex; justify-content: center; }
 
 /* == MAIN STUFF!!! == */
-body { background-image: url(https://raw.githubusercontent.com/worsoreis/worsoreis.github.io/refs/heads/main/Assets/Images/hyena.png); background-repeat: repeat; color: var(--text-color); margin: 0; }
+body { background: black; background-image: url(https://raw.githubusercontent.com/worsoreis/worsoreis.github.io/refs/heads/main/Assets/Images/hyena.png); background-repeat: repeat; margin: 0; }
   
 .header { margin: 10px 0;  font-family: var(--deltarune-font); color: white; font-size: 40px;  text-shadow: var(--title-shadow);  display: flex;  align-items: center; justify-content: center; }
 
-.navbar { border-image: url(https://raw.githubusercontent.com/worsoreis/worsoreis.github.io/refs/heads/main/Assets/Borders/border.gif) 52 stretch; border: 26px solid transparent; image-rendering: pixelated; border-image-slice: 27,3% fill; display: flex; justify-content: center;}
-.navbar a { font-size: 25px; text-decoration: none; padding: 10px; padding-left: 40px; align-items: center; }
-.navbar a:hover { color: red; }
+#navbar { border: var(--border); display: flex; width: 100%}
+#navbar a { font-size: 25px; text-decoration: none; padding: 10px; padding-left: 40px; align-items: center; }
+#navbar a:hover { color: red; }
 
 .box { background-color: black; border: var(--smallborder); padding: 10px; margin: 10px; }
 
