@@ -96,11 +96,6 @@ main {
      width: 575px;
      }
 
-footer {
-   margin: 10px 0px;
-   width: 100%;
-       }
-
             /* what's this "order" stuff about??
     allow me to explain!
     if you're using both sidebars, the "order" value
@@ -116,7 +111,7 @@ footer {
             }
 
             footer {
-                background-color: #13092D;
+                background-color: black;
                 /* background color for footer */
                 width: 100%;
                 padding: 10px;
@@ -162,7 +157,7 @@ footer {
                 #leftSidebar {
                     order: 2;
                 }
-                #footer {
+                #rightSidebar {
                     order: 3;
                 }
                 #navbar ul {
