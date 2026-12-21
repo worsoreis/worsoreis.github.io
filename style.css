@@ -13,9 +13,9 @@
 @font-face { font-family: 'Witchqueen'; src: url("Assets/Fonts/Witchqueen.ttf") format("truetype"); }
 
 a {font-family: 'Pixel';}
+a:hover {font-family: 'PixelBold';}
 b {font-family: 'PixelBold;'}
 p {font-family: 'Pixel';}
-li {font-family: 'PixelBold';}
 h1 {font-family: 'Deltarune';}
 
 body {
