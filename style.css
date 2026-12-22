@@ -19,6 +19,7 @@ b { font-family: 'PixelBold'; }
 p { font-family: 'Pixel'; }
 h1 { font-family: 'Deltarune'; }
 
+--header-img { background-image: url (); }
 
 /* ===== Background layout ===== */
 body { margin: 0; background: black; 
@@ -35,8 +36,7 @@ background-repeat: repeat; color: white; }
 
 #flex {display: flex;}
 
-#header { width: 100%; background-color: #5e4e8c; height: 150px; background-image: var(--header-image); 
-background-size: 100%; margin: 10px 0; }
+#header { width: 100%; background-color: #e12121; height: 100px; margin: 10px 0; }
 
 #navbar { height: 40px; background-color: black; width: 100%; }
 #navbar ul { display: flex; padding: 0; margin: 0; list-style-type: none; justify-content: space-evenly; }
