@@ -44,8 +44,8 @@ background-repeat: repeat; color: white; image-rendering: pixelated; }
 #navbar li a { color: white; } 
 #navbar li a:hover { color: yellow; text-decoration: underline; }
 
-aside { background-color: #e12121; border: 2px solid #fabebe; width: 100px; padding: 10px; font-size: 12px; }
-main { background-color: #080808; border: 2px solid white; flex: 1; padding: 15px; order: 2; width: 100%; }
+aside { background-color: #e12121; border: 2px solid #fabebe; width: 125px; padding: 10px; font-size: 12px; }
+main { background-color: #080808; border: 2px solid white; flex: 1; padding: 15px; order: 2; width: 625px; }
 footer { background-color: black; border: 2px solid white; width: 100%; margin: 10px 0; text-align: center; }
 
 
