@@ -36,7 +36,7 @@ background-repeat: repeat; color: white; }
 
 #flex {display: flex;}
 
-#header { width: 100%; background-color: #e12121; height: 100px; margin: 10px 0; }
+#header { width: 100%; background-color: #e12121; height: 125px; margin: 10px 0; }
 
 #navbar { height: 40px; background-color: black; width: 100%; }
 #navbar ul { display: flex; padding: 0; margin: 0; list-style-type: none; justify-content: space-evenly; }
@@ -46,7 +46,7 @@ background-repeat: repeat; color: white; }
 
 aside { background-color: #e12121; border: 2px solid #fabebe; width: 150px; padding: 10px; font-size: 12px; }
 main { background-color: #080808; border: 2px solid white; flex: 1; padding: 10px; order: 2; width: 100%; }
-footer { background-color: black; border: 2px solid white; width: 100%; margin: 10px 0; text-align: center }
+footer { background-color: black; border: 2px solid white; width: 100%; height: 45px; margin: 10px 0; text-align: center }
 
 
 /* ===== Animations ===== */
