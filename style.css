@@ -98,6 +98,7 @@ main {
 
 footer {
      background-color: black;
+     border: 2px solid white;
      width: 100%;
      padding: 5px 0;
      margin: 10px 0;
