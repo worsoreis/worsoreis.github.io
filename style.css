@@ -19,18 +19,18 @@ b { font-family: 'PixelBold'; }
 p { font-family: 'Pixel'; }
 h1 { font-family: 'Deltarune'; }
 
---header-img { background-image: url (); }
+--header-img { background-image: url(); }
+--intro-img { background-image: url(); }
 
 /* ===== Background layout ===== */
 body { margin: 0; background: black; 
 background-image: url(https://raw.githubusercontent.com/worsoreis/worsoreis.github.io/refs/heads/main/Assets/Images/hyena.png); 
-background-repeat: repeat; color: white; }
+background-repeat: repeat; color: white; image-rendering: pixelated; }
 
 { box-sizing: border-box; }
 
 
 /* ===== Layout ===== */
-
 #container { max-width: 750px; margin: 0 auto; }
 #container a { color: #ED64F5; font-weight: bold; }
 
@@ -44,9 +44,13 @@ background-repeat: repeat; color: white; }
 #navbar li a { color: white; } 
 #navbar li a:hover { color: yellow; text-decoration: underline; }
 
-aside { background-color: #e12121; border: 2px solid #fabebe; width: 150px; padding: 10px; font-size: 12px; }
+aside { background-color: #e12121; border: 2px solid #fabebe; width: 100px; padding: 10px; font-size: 12px; }
 main { background-color: #080808; border: 2px solid white; flex: 1; padding: 10px; order: 2; width: 100%; }
 footer { background-color: black; border: 2px solid white; width: 100%; height: 45px; margin: 10px 0; text-align: center }
+
+
+/* ===== Other ===== */
+.stamp { float:left; max-width: 240px; max-height: 240px; }
 
 
 /* ===== Animations ===== */
