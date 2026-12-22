@@ -45,7 +45,7 @@ background-size: 100%; margin: 10px 0; }
 #navbar li a:hover { color: yellow; text-decoration: underline; }
 
 aside { background-color: #241445; width: 175px; padding: 10px; font-size: 12px; }
-main { background-color: #272727; flex: 1; padding: 10px; order: 2; width: 575px; }
+main { background-color: #272727; border: 2px solid white; flex: 1; padding: 10px; order: 2; width: 575px; }
 footer { background-color: black; border: 2px solid white; width: 100%; padding: 5px 0; margin: 10px 0; text-align: center }
 
 
