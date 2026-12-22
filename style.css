@@ -36,9 +36,9 @@ background-repeat: repeat; color: white; image-rendering: pixelated; }
 
 #flex {display: flex;}
 
-#header { width: 100%; background-color: #e12121; height: 125px; margin: 10px 0; }
+#header { width: 100%; background-color: #e12121; height: 125px; margin: 10px 0; border: 2px solid white; }
 
-#navbar { height: 40px; background-color: black; width: 100%; }
+#navbar { height: 40px; background-color: black; width: 100%; border: 2px solid white; }
 #navbar ul { display: flex; padding: 0; margin: 0; list-style-type: none; justify-content: space-evenly; }
 #navbar li { padding-top: 10px; }
 #navbar li a { color: white; } 
