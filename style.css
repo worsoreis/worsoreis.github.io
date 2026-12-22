@@ -46,7 +46,7 @@ background-size: 100%; margin: 10px 0; }
 
 aside { background-color: #e12121; border: 2px solid #fabebe; width: 150px; padding: 10px; font-size: 12px; }
 main { background-color: #080808; border: 2px solid white; flex: 1; padding: 10px; order: 2; width: 100%; }
-footer { background-color: black; border: 2px solid white; width: 100%; padding: 5px 0; text-align: center }
+footer { background-color: black; border: 2px solid white; width: 100%; margin: 10px 0; text-align: center }
 
 
 /* ===== Animations ===== */
