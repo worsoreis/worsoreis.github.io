@@ -46,7 +46,7 @@ background-repeat: repeat; color: white; image-rendering: pixelated; }
 
 aside { background-color: #e12121; border: 2px solid #fabebe; width: 100px; padding: 10px; font-size: 12px; }
 main { background-color: #080808; border: 2px solid white; flex: 1; padding: 10px; order: 2; width: 100%; }
-footer { background-color: black; border: 2px solid white; width: 100%; height: 45px; margin: 10px 0; text-align: center }
+footer { background-color: black; border: 2px solid white; width: 100%; height: 45px; padding: 5px; margin: 10px 0; text-align: center }
 
 
 /* ===== Other ===== */
