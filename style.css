@@ -65,7 +65,8 @@ footer { background-color: black; border: 2px solid white; width: 100%; margin: 
 /* ===== Other elements for layout ===== */
 .box { background-color: #13092D; border: 2px solid white; padding: 10px; }
 
-
+.button { border: 1px solid white; }
+.button:hover { border: 1px solid yellow; }
 /* ===== Media Query ===== */
  @media only screen and (max-width: 800px) {
    #flex {
