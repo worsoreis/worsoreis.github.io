@@ -54,25 +54,9 @@ footer { background-color: black; border: 2px solid white; width: 100%; padding:
 
 /* <-- Order layout bs --> */
 
-#leftSidebar { order: 1; }
 
-
-            /* this is just a cool box, it's the darker colored one */
-            .box {
-                background-color: #13092D;
-                border: 1px solid #ED64F5;
-                padding: 10px;
-            }
-
-            /* CSS for extras */
-
-            #topBar {
-                width: 100%;
-                height: 30px;
-                padding: 10px;
-                font-size: smaller;
-                background-color: #13092D;
-            }
+/* <-- Other elements for layout --> */
+.box { background-color: #13092D; border: 2px solid white; padding: 10px; }
 
 
 /* <-- Media Query --> */
@@ -85,23 +69,9 @@ footer { background-color: black; border: 2px solid white; width: 100%; padding:
       width: 100%;
          }
 
-                /* the order of the items is adjusted here for responsiveness!
-      since the sidebars would be too small on a mobile device.
-      feel free to play around with the order!
-      */
-                main {
-                    order: 1;
-                }
-                #leftSidebar {
-                    order: 2;
-                }
-                #rightSidebar {
-                    order: 3;
-                }
-                #navbar ul {
-                    flex-wrap: wrap;
-                }
-            }
-        </style>
+/* <--  NEVER DELETE. IT'S FOR RESPONSIVENESS. --> */
+ main { order: 1; }
+#leftSidebar { order: 2; }
+#navbar ul { flex-wrap: wrap; }
 
     
