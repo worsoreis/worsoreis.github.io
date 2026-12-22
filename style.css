@@ -45,7 +45,7 @@ background-size: 100%; margin: 10px 0; }
 #navbar li a:hover { color: yellow; text-decoration: underline; }
 
 aside { background-color: #241445; width: 175px; padding: 10px; font-size: 12px; }
-main { background-color: #080808; border: 2px solid white; flex: 1; padding: 10px; order: 2; width: 575px; }
+main { background-color: #080808; border: 2px solid white; flex: 1; padding: 10px; order: 2; width: 100%; }
 footer { background-color: black; border: 2px solid white; width: 100%; padding: 5px 0; margin: 10px 0; text-align: center }
 
 
@@ -53,6 +53,10 @@ footer { background-color: black; border: 2px solid white; width: 100%; padding:
 /* <- Moving background -> */
 .movebg { animation: movebg 16s linear infinite; }
 @keyframes movebg { from { background-position: -180px;} to { background-position: 180px -180px;}}
+
+/* <- Rainbow -> */
+.rainbow { animation: rainbow 16s linear infinite; background: linear-gradient(90deg, red, #ffa500, yellow, #00FF00, cyan, blue, #9F00FF, #FF00FF,red ); background-size: 400% auto; background-clip: text; color: transparent; }
+@keyframes rainbow { from { background-position: 0 50%;} to { background-position: 400% 50%;}}
 
 /* ===== Other elements for layout ===== */
 .box { background-color: #13092D; border: 2px solid white; padding: 10px; }
