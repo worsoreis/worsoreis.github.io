@@ -1,9 +1,9 @@
-/* Oh hey! I think you're lost. Unless you want to check my CSS, you may leave. :) */
+/* Oh hey! I think you're lost. Unless you want to check my CSS, you may want to leave. You can use my CSS, just credit me somewhere plez. :) */
 /* This is heavily inspired by sadgrl's layout, OUR savior. I was kind of lazy remaking all my css from scratch to be honest.*/
 /* Consider that I started off from her base and added my other shitty css file. */
 
 
-/* <-- Fonts & text --> */
+/* <-- Text & aesthetic variables --> */
 @font-face { font-family: 'Chubster'; src: url("Assets/Fonts/Chubster.ttf") format("truetype"); }
 @font-face { font-family: 'FrogPrincess'; src: url("Assets/Fonts/FrogPrincess.ttf") format("truetype"); }
 @font-face { font-family: 'Dysinfo'; src: url("Assets/Fonts/dysin4mation.ttf") format("truetype"); }
@@ -18,9 +18,6 @@ a:hover { font-family: 'PixelBold'; }
 b { font-family: 'PixelBold'; }
 p { font-family: 'Pixel'; }
 h1 { font-family: 'Deltarune'; }
-
-
-/* <-- Aesthetical variables --> */
 
 
 /* Background layout */
@@ -41,7 +38,7 @@ background-repeat: repeat; color: white; }
 #header { width: 100%; background-color: #5e4e8c; height: 150px; background-image: var(--header-image); 
 background-size: 100%; margin: 10px 0; }
 
-#navbar { height: 40px; background-color: #13092D; width: 100%; }
+#navbar { height: 40px; background-color: black; border: 4px solid white; width: 100%; }
 #navbar ul { display: flex; padding: 0; margin: 0; list-style-type: none; justify-content: space-evenly; }
 #navbar li { padding-top: 10px; }
 #navbar li a { color: white; } 
@@ -49,7 +46,7 @@ background-size: 100%; margin: 10px 0; }
 
 aside { background-color: #241445; width: 175px; padding: 10px; font-size: 12px; }
 main { background-color: #43256E; flex: 1; padding: 10px; order: 2; width: 575px; }
-footer { background-color: black; border: 2px solid white; width: 100%; padding: 5px 0; margin: 10px 0; text-align: center }
+footer { background-color: black; border: 4px solid white; width: 100%; padding: 5px 0; margin: 10px 0; text-align: center }
 
 
 /* <-- Order layout bs --> */
